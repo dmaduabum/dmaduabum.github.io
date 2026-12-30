@@ -66,7 +66,7 @@ p { margin: 0; }
 .hero-text .body { color: var(--body); margin-bottom: 18px; }
 .links { display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 15px; font-weight: 500; margin-top: 10px; }
 .headshot {
-  flex: 1 1 220px; max-width: 280px; width: 100%; aspect-ratio: 227 / 310; object-fit: cover;
+  flex: 1 1 220px; max-width: 280px; width: 100%; aspect-ratio: 3 / 4; height: auto; object-fit: cover;
   border-radius: 4px; background: var(--slot);
 }
 

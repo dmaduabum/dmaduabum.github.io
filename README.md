@@ -22,4 +22,6 @@ Settings → Pages → Build and deployment → Source: **Deploy from a branch**
 
 The `.nojekyll` file tells GitHub Pages to serve the files as they are, without running Jekyll.
 
+The CV linked on the site is `assets/pdf/cv.pdf`.
+
 The previous al-folio version of the site is kept on the `al-folio-backup` branch.
