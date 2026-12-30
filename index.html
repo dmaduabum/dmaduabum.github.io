@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dili K. Maduabum</title>
+  <meta name="description" content="Dili K. Maduabum builds causal inference tools and applies them to social networks and to markets reshaped by AI.">
+  <meta name="author" content="Dili K. Maduabum">
+  <link rel="canonical" href="https://dmaduabum.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Dili K. Maduabum">
+  <meta property="og:description" content="Causal inference tools, networks and interference, and AI in two-sided markets.">
+  <meta property="og:url" content="https://dmaduabum.github.io/">
+  <meta property="og:image" content="https://dmaduabum.github.io/assets/img/headshot.jpg">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+
+  <header class="site-header">
+    <a class="brand" href="#top">Dili K. Maduabum</a>
+    <nav aria-label="Main">
+      <a href="#research">Research</a>
+      <a href="#software">Software</a>
+      <a href="#experience">Experience</a>
+      <a href="#teaching">Teaching</a>
+      <a class="pill" href="assets/pdf/cv.pdf">CV</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section id="top" class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">Statistics · Causal inference · Computational social science</p>
+        <h1>Dili K. Maduabum</h1>
+        <p class="lede">I build tools for getting credible causal answers from messy, modern data, and apply them to social networks and to markets being reshaped by AI.</p>
+        <p class="body">My methods work includes matching designs with more statistical power and debiased machine learning for difference-in-differences. On the applied side, I've studied peer networks in violence-prevention trials and how buyers and sellers respond to AI on online marketplaces.</p>
+        <p class="body">I hold an M.S. in Econometrics and Quantitative Economics from the University of Michigan, an M.A. in International and Development Economics from Yale, and B.S. degrees in Mathematics and Economics from the University of Missouri.</p>
+        <div class="links">
+          <a href="mailto:maduabum@umich.edu">Email</a>
+          <a href="https://github.com/dmaduabum">GitHub</a>
+          <a href="https://linkedin.com/in/dilimaduabum">LinkedIn</a>
+          <a href="assets/pdf/cv.pdf">CV (PDF)</a>
+        </div>
+      </div>
+      <img class="headshot" src="assets/img/headshot.jpg" alt="Dili Maduabum" width="227" height="310">
+    </section>
+
+    <section class="block" aria-labelledby="threads-h">
+      <h2 id="threads-h">Research threads</h2>
+      <div class="threads">
+        <div>
+          <p class="num" aria-hidden="true">01</p>
+          <h3>Causal inference tools</h3>
+          <p>More powerful matched designs for observational studies, debiased ML for continuous-treatment DiD, and causal questions asked of text data.</p>
+        </div>
+        <div>
+          <p class="num" aria-hidden="true">02</p>
+          <h3>Networks and interference</h3>
+          <p>Measuring spillovers when treatments travel through peers: network construction at scale and randomized saturation designs.</p>
+        </div>
+        <div>
+          <p class="num" aria-hidden="true">03</p>
+          <h3>AI in two-sided markets</h3>
+          <p>How AI tools, recommendations and ranking change what buyers see, what sellers do, and who benefits.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="research" class="block" aria-labelledby="papers-h">
+      <h2 id="papers-h">Papers and work in progress</h2>
+      <div class="rows">
+        <article class="row">
+          <p class="label status">In preparation</p>
+          <div class="content">
+            <h3>K-Tuples Matching for Observational Studies</h3>
+            <p class="meta">with Katherine Brumberg · for submission to <em>JRSS Series A</em></p>
+            <p class="desc">Generalizes triples matching to matched sets of any size k that mix treated and control units, with inference via sensitivity analysis and design sensitivity. Applied to center-based pre-K and fifth-grade reading in ECLS-K:2011.</p>
+            <div class="actions"><a href="https://github.com/dmaduabum/ktuples_pkg">R package</a></div>
+          </div>
+        </article>
+        <article class="row">
+          <p class="label status">In progress</p>
+          <div class="content">
+            <h3>Automatic Debiased Machine Learning for Difference-in-Differences with Continuous Treatments</h3>
+            <p class="meta">with Kaspar Wüthrich</p>
+            <p class="desc">Studies how automatic debiased ML can be brought to DiD settings where treatment intensity varies continuously.</p>
+          </div>
+        </article>
+        <article class="row">
+          <p class="label status">In progress</p>
+          <div class="content">
+            <!-- TODO: confirm working title and coauthors -->
+            <h3>Ranking Position and Consumer Search: Evidence from Randomized Hotel Listings <span class="tbd">[working title]</span></h3>
+            <p class="desc">Uses Expedia's randomized hotel ordering to estimate how listing position affects clicks and bookings.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="software" class="block" aria-labelledby="sw-h">
+      <h2 id="sw-h">Software</h2>
+      <div class="cards">
+        <a class="card" href="https://github.com/dmaduabum/ktuples_pkg">
+          <p class="kind">R PACKAGE</p>
+          <h3>ktuples</h3>
+          <p>k-tuples matching through one <code>ktuples_match()</code> call. Passes R CMD check with no errors or warnings.</p>
+        </a>
+        <a class="card" href="https://github.com/dmaduabum/causaldata">
+          <p class="kind">PYTHON LIBRARY</p>
+          <h3>causaldata</h3>
+          <p>Simulates correlated mixed-type covariates, treatments with known effects, panels and missing data, for power analysis and testing estimators.</p>
+        </a>
+        <a class="card" href="https://github.com/dmaduabum/resume-matcher">
+          <p class="kind">WEB APP</p>
+          <h3>Job–Résumé Matcher</h3>
+          <p>Pairs each job requirement with the closest line of a résumé using sentence embeddings, flags skill gaps, and ranks several jobs at once.</p>
+        </a>
+      </div>
+    </section>
+
+    <section id="experience" class="block" aria-labelledby="exp-h">
+      <h2 id="exp-h">Research experience</h2>
+      <div class="rows tight">
+        <div class="row">
+          <p class="label">2025–2026</p>
+          <div class="content">
+            <h3>University of Chicago Urban Labs</h3>
+            <p class="desc">Graduate RA with Sara Heller and Ashley Craig. Built network pipelines linking 500K+ individuals across school, district and crime records to study spillovers in violence-prevention RCTs.</p>
+          </div>
+        </div>
+        <div class="row">
+          <p class="label">Summer 2025</p>
+          <div class="content">
+            <h3>Microsoft Research</h3>
+            <p class="desc">Research intern, mentored by Weishuang Liu. Mixed-methods study of AI-mediated marketplaces (10K+ Reddit posts, ~1,000 survey responses, 25+ interviews); helped design a randomized saturation experiment on AI and entrepreneurship.</p>
+          </div>
+        </div>
+        <div class="row">
+          <p class="label">2023–2024</p>
+          <div class="content">
+            <h3>Yale University</h3>
+            <p class="desc">Graduate RA. Built pipelines for ~200K court records, supported RCT implementation, and simulated pricing mechanisms against theory.</p>
+          </div>
+        </div>
+        <div class="row">
+          <p class="label">2022–2023</p>
+          <div class="content">
+            <h3>MIT</h3>
+            <p class="desc">Technical Associate with Tavneet Suri. Regression discontinuity analysis of Kenya's universal pension and policy briefs on social protection.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="teaching" class="block three">
+      <div>
+        <h2>Teaching and service</h2>
+        <p><strong>Graduate Student Instructor</strong>, Principles of Economics (Econ 101), University of Michigan</p>
+        <p><strong>Application reviewer</strong>, Michigan Statistics master's admissions, 2025</p>
+      </div>
+      <div>
+        <h2>Talks</h2>
+        <!-- TODO: Federal Reserve Bank, talk title, year -->
+        <p>[Federal Reserve Bank, talk title, year]</p>
+        <p>Microsoft Research Intern Symposium, 2025</p>
+      </div>
+      <div>
+        <h2>Honors</h2>
+        <p>Sylff Fellowship</p>
+        <p>EGC-IDE Master's Scholarship, Yale (full tuition and stipend)</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Away from work: competitive sudoku, board games and manhwa.</p>
+    <p>© 2026 Dili K. Maduabum</p>
+  </footer>
+
+</div>
+</body>
+</html>
