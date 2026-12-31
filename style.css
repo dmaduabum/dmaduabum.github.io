@@ -94,7 +94,7 @@ section.block > h2 { font-size: 34px; margin-bottom: 32px; }
 .row .actions { display: flex; gap: 18px; font-size: 14px; font-weight: 500; margin-top: 10px; }
 
 /* software cards */
-.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; max-width: 760px; }
 .card {
   display: block; padding: 24px; background: var(--card); border: 1px solid var(--rule);
   border-radius: 6px; text-decoration: none; color: var(--ink); transition: border-color .15s;
